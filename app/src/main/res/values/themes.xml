@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.MyApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Фото на фоне -->
+        <item name="android:windowBackground">@drawable/background_photo</item>
+        <!-- Цвет текста тулбара, если нужен -->
+        <item name="colorPrimary">#434343</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+    </style>
+
+    <!-- Для удобства можно сделать алиас для всего приложения -->
+    <style name="Theme.SmartShoppingList" parent="Theme.MyApp" />
+</resources>

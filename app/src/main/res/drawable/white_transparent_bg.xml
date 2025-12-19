@@ -1,0 +1,4 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#FFFFFFFF"/> <!-- CC = ~80% прозрачности -->
+    <corners android:radius="12dp"/> <!-- скруглённые углы -->
+</shape>
